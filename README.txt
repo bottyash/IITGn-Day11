@@ -167,16 +167,4 @@ PART D — AI-Augmented Task (10%)
     - What was missing (Poisson as limit of Binomial, CDF plots, the
       CLT connection showing Binomial approaches Normal as n grows)
 
-
---------------------------------------------------------------------------------
-HOW TO SUBMIT
---------------------------------------------------------------------------------
-
-1. Push both .ipynb files to your GitHub repository under the path:
-     /week4/day19/
-
-2. Confirm all cells have outputs (run each notebook fully before pushing).
-
-3. Submit the GitHub repository link on LMS before Day 20 · 09:15 AM.
-
 ================================================================================
